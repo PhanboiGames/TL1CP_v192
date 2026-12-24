@@ -1,0 +1,119 @@
+material Hum_Head_Des01/Scalp
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.588000 0.588000 0.588000
+                        diffuse 0.588000 0.588000 0.588000
+                        specular 0.000000 0.000000 0.000000 0
+                        emissive 0.400000 0.400000 0.400000
+                        texture_unit
+                        {
+                                texture HUM_FACE_DESTRO01.PNG
+                        }
+                }
+        }
+}
+material Hum_Head_Des01/Eyes
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.588000 0.588000 0.588000
+                        diffuse 0.588000 0.588000 0.588000
+                        specular 0.000000 0.000000 0.000000 0
+                        emissive 0.400000 0.400000 0.400000
+                        texture_unit
+                        {
+                                texture HUM_FACE_DESTRO01.PNG
+                        }
+                }
+        }
+}
+material Hum_Head_Des01/Hair
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.588000 0.588000 0.588000
+                        diffuse 0.588000 0.588000 0.588000
+                        specular 0.000000 0.000000 0.000000 0
+                        emissive 0.400000 0.400000 0.400000
+                        texture_unit
+                        {
+                                texture HAIR01_BLACK.DDS
+                        }
+                }
+        }
+}
+material HuM_head_Des01/Chest
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.588000 0.588000 0.588000
+                        diffuse 0.588000 0.588000 0.588000
+                        specular 0.000000 0.000000 0.000000 0
+                        emissive 0.400000 0.400000 0.400000
+                        texture_unit
+                        {
+                                texture HUM_FACE_DESTRO01.PNG
+                        }
+                }
+        }
+}
+material Hum_Head_Des01/Ears
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.588000 0.588000 0.588000
+                        diffuse 0.588000 0.588000 0.588000
+                        specular 0.000000 0.000000 0.000000 0
+                        emissive 0.400000 0.400000 0.400000
+                        texture_unit
+                        {
+                                texture HUM_FACE_DESTRO01.PNG
+                        }
+                }
+        }
+}
+material Hum_Head_Des01/Jaw
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.588000 0.588000 0.588000
+                        diffuse 0.588000 0.588000 0.588000
+                        specular 0.000000 0.000000 0.000000 0
+                        emissive 0.400000 0.400000 0.400000
+                        texture_unit
+                        {
+                                texture HUM_FACE_DESTRO01.PNG
+                        }
+                }
+        }
+}
+material Hum_Head_Des01/JawSide
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.588000 0.588000 0.588000
+                        diffuse 0.588000 0.588000 0.588000
+                        specular 0.000000 0.000000 0.000000 0
+                        emissive 0.400000 0.400000 0.400000
+                        texture_unit
+                        {
+                                texture HUM_FACE_DESTRO01.PNG
+                        }
+                }
+        }
+}

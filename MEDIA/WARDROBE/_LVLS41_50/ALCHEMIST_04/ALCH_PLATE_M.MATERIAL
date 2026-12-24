@@ -1,0 +1,187 @@
+material Alch_Plate_M/ExHand
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.529412 0.529412 0.529412
+                        diffuse 0.529412 0.529412 0.529412
+                        specular 0.000000 0.000000 0.000000 0
+                        emissive 0.000000 0.000000 0.000000
+                        texture_unit
+                        {
+                                texture alchemist_plate_extra.dds
+                        }
+                }
+        }
+}
+material Alch_Plate_M/Thighs
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.588000 0.588000 0.588000
+                        diffuse 0.588000 0.588000 0.588000
+                        specular 0.000000 0.000000 0.000000 0
+                        emissive 0.400000 0.400000 0.400000
+                        texture_unit
+                        {
+                                texture NULL_01.DDS
+                        }
+                }
+        }
+}
+material Alch_Plate_M/ExChest
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.529412 0.529412 0.529412
+                        diffuse 0.529412 0.529412 0.529412
+                        specular 0.000000 0.000000 0.000000 0
+                        emissive 0.000000 0.000000 0.000000
+                        texture_unit
+                        {
+                                texture alchemist_plate_extra.dds
+                        }
+                }
+        }
+}
+material Alch_Plate_M/ExFoot
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.529412 0.529412 0.529412
+                        diffuse 0.529412 0.529412 0.529412
+                        specular 0.000000 0.000000 0.000000 0
+                        emissive 0.000000 0.000000 0.000000
+                        texture_unit
+                        {
+                                texture alchemist_plate_extra.dds
+                        }
+                }
+        }
+}
+material Alch_Plate_M/Pauldrons
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.588000 0.588000 0.588000
+                        diffuse 0.588000 0.588000 0.588000
+                        specular 0.000000 0.000000 0.000000 0
+                        emissive 0.000000 0.000000 0.000000
+                        texture_unit
+                        {
+                                texture alchemist_plate_shoulder.dds
+                        }
+                }
+        }
+}
+material Alch_Plate_M/Extra
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.529412 0.529412 0.529412
+                        diffuse 0.529412 0.529412 0.529412
+                        specular 0.000000 0.000000 0.000000 0
+                        emissive 0.000000 0.000000 0.000000
+                        texture_unit
+                        {
+                                texture alchemist_plate_gloves_extra.dds
+                        }
+                }
+        }
+}
+material Alch_Plate_M/Helmet
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.588000 0.588000 0.588000
+                        diffuse 0.588000 0.588000 0.588000
+                        specular 0.000000 0.000000 0.000000 0
+                        emissive 0.000000 0.000000 0.000000
+                        texture_unit
+                        {
+                                texture alchemist_plate_helm.dds
+                        }
+                }
+        }
+}
+material Alch_Plate_M/Belt
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.529412 0.529412 0.529412
+                        diffuse 0.529412 0.529412 0.529412
+                        specular 0.000000 0.000000 0.000000 0
+                        emissive 0.000000 0.000000 0.000000
+                        texture_unit
+                        {
+                                texture alchemist_plate_chest.png
+                        }
+                }
+        }
+}
+material Alch_Plate_M/MidArm
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.588000 0.588000 0.588000
+                        diffuse 0.588000 0.588000 0.588000
+                        specular 0.000000 0.000000 0.000000 0
+                        emissive 0.400000 0.400000 0.400000
+                        texture_unit
+                        {
+                                texture NULL_01.DDS
+                        }
+                }
+        }
+}
+material Alch_Plate_M/ExMidArm
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.588000 0.588000 0.588000
+                        diffuse 0.588000 0.588000 0.588000
+                        specular 0.000000 0.000000 0.000000 0
+                        emissive 0.400000 0.400000 0.400000
+                        texture_unit
+                        {
+                                texture alchemist_plate_extra.dds
+                        }
+                }
+        }
+}
+material Alch_Plate_M/MidLeg
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.588000 0.588000 0.588000
+                        diffuse 0.588000 0.588000 0.588000
+                        specular 0.000000 0.000000 0.000000 0
+                        emissive 0.400000 0.400000 0.400000
+                        texture_unit
+                        {
+                                texture NULL_01.DDS
+                        }
+                }
+        }
+}

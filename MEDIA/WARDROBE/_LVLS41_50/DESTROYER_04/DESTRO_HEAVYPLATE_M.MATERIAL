@@ -1,0 +1,204 @@
+material destro_hplate_m/ExHand
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.588000 0.588000 0.588000
+                        diffuse 0.588000 0.588000 0.588000
+                        specular 0.000000 0.000000 0.000000 0
+                        emissive 0.400000 0.400000 0.400000
+                        texture_unit
+                        {
+                                texture destro_hplate_extra.dds
+                        }
+                }
+        }
+}
+material destro_hplate_m/Chest
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.588000 0.588000 0.588000
+                        diffuse 0.588000 0.588000 0.588000
+                        specular 0.000000 0.000000 0.000000 0
+                        emissive 0.400000 0.400000 0.400000
+                        texture_unit
+                        {
+                                texture destro_hplate_chest.PNG
+                        }
+                }
+        }
+}
+material destro_hplate_m/Eyes
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.588000 0.588000 0.588000
+                        diffuse 0.588000 0.588000 0.588000
+                        specular 0.000000 0.000000 0.000000 0
+                        emissive 0.400000 0.400000 0.400000
+                        texture_unit
+                        {
+                                texture NULL_01.DDS
+                        }
+                }
+        }
+}
+material destro_hplate_m/Thighs
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.588000 0.588000 0.588000
+                        diffuse 0.588000 0.588000 0.588000
+                        specular 0.000000 0.000000 0.000000 0
+                        emissive 0.400000 0.400000 0.400000
+                        texture_unit
+                        {
+                                texture destro_hplate_pants.png
+                        }
+                }
+        }
+}
+material destro_hplate_m/ExFoot
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.745098 0.745098 0.745098
+                        diffuse 0.745098 0.631373 0.529412
+                        specular 0.000000 0.000000 0.000000 0
+                        emissive 0.000000 0.000000 0.000000
+                        texture_unit
+                        {
+                                texture destro_hplate_extra.dds
+                        }
+                }
+        }
+}
+material destro_hplate_m/JawSide
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.588000 0.588000 0.588000
+                        diffuse 0.588000 0.588000 0.588000
+                        specular 0.000000 0.000000 0.000000 0
+                        emissive 0.400000 0.400000 0.400000
+                        texture_unit
+                        {
+                                texture NULL_01.DDS
+                        }
+                }
+        }
+}
+material destro_hplate_m/ExChest
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.745098 0.745098 0.745098
+                        diffuse 0.745098 0.631373 0.529412
+                        specular 0.000000 0.000000 0.000000 0
+                        emissive 0.000000 0.000000 0.000000
+                        texture_unit
+                        {
+                                texture destro_hplate_extra.dds
+                        }
+                }
+        }
+}
+material destro_hplate_m/Pauldrons
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.588000 0.588000 0.588000
+                        diffuse 0.588000 0.588000 0.588000
+                        specular 0.000000 0.000000 0.000000 0
+                        emissive 0.000000 0.000000 0.000000
+                        texture_unit
+                        {
+                                texture destro_hplate_extra.dds
+                        }
+                }
+        }
+}
+material destro_hplate_m/Helmet
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.745098 0.745098 0.745098
+                        diffuse 0.745098 0.631373 0.529412
+                        specular 0.000000 0.000000 0.000000 0
+                        emissive 0.000000 0.000000 0.000000
+                        texture_unit
+                        {
+                                texture destro_hplate_extra.dds
+                        }
+                }
+        }
+}
+material destro_hplate_m/Belt
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.588000 0.588000 0.588000
+                        diffuse 0.588000 0.588000 0.588000
+                        specular 0.000000 0.000000 0.000000 0
+                        emissive 0.400000 0.400000 0.400000
+                        texture_unit
+                        {
+                                texture destro_hplate_extra.dds
+                        }
+                }
+        }
+}
+material destro_hplate_m/ExForearm
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.745098 0.745098 0.745098
+                        diffuse 0.745098 0.631373 0.529412
+                        specular 0.000000 0.000000 0.000000 0
+                        emissive 0.000000 0.000000 0.000000
+                        texture_unit
+                        {
+                                texture destro_hplate_extra.dds
+                        }
+                }
+        }
+}
+material destro_hplate_m/Jaw
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.588000 0.588000 0.588000
+                        diffuse 0.588000 0.588000 0.588000
+                        specular 0.000000 0.000000 0.000000 0
+                        emissive 0.400000 0.400000 0.400000
+                        texture_unit
+                        {
+                                texture NULL_01.DDS
+                        }
+                }
+        }
+}

@@ -1,0 +1,221 @@
+material destro_f_spiked/Eyes
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.588000 0.588000 0.588000
+                        diffuse 0.588000 0.588000 0.588000
+                        specular 0.000000 0.000000 0.000000 0
+                        emissive 0.400000 0.400000 0.400000
+                        texture_unit
+                        {
+                                texture NULL_01.DDS
+                        }
+                }
+        }
+}
+material destro_f_spiked/Pauldrons
+{
+        technique
+        {
+                pass
+                {
+                        ambient 1.000000 1.000000 1.000000
+                        diffuse 0.800000 0.800000 0.800000
+                        specular 1.000000 1.000000 1.000000 0
+                        emissive 0.000000 0.000000 0.000000
+                        texture_unit
+                        {
+                                texture spike_extra_new.dds
+                        }
+                }
+        }
+}
+material destro_f_spiked/Thighs
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.588000 0.588000 0.588000
+                        diffuse 0.588000 0.588000 0.588000
+                        specular 0.000000 0.000000 0.000000 0
+                        emissive 0.400000 0.400000 0.400000
+                        texture_unit
+                        {
+                                texture spiked_pants_new.png
+                        }
+                }
+        }
+}
+material destro_f_spiked/MidArm
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.588000 0.588000 0.588000
+                        diffuse 0.588000 0.588000 0.588000
+                        specular 0.000000 0.000000 0.000000 0
+                        emissive 0.400000 0.400000 0.400000
+                        texture_unit
+                        {
+                                texture NULL_01.DDS
+                        }
+                }
+        }
+}
+material destro_f_spiked/ExForearm
+{
+        technique
+        {
+                pass
+                {
+                        ambient 1.000000 1.000000 1.000000
+                        diffuse 0.800000 0.800000 0.800000
+                        specular 1.000000 1.000000 1.000000 0
+                        emissive 0.000000 0.000000 0.000000
+                        texture_unit
+                        {
+                                texture spike_extra_new.dds
+                        }
+                }
+        }
+}
+material destro_f_spiked/ExCalf
+{
+        technique
+        {
+                pass
+                {
+                        ambient 1.000000 1.000000 1.000000
+                        diffuse 0.800000 0.800000 0.800000
+                        specular 1.000000 1.000000 1.000000 0
+                        emissive 0.000000 0.000000 0.000000
+                        texture_unit
+                        {
+                                texture spike_extra_new.dds
+                        }
+                }
+        }
+}
+material destro_f_spiked/Helmet
+{
+        technique
+        {
+                pass
+                {
+                        ambient 1.000000 1.000000 1.000000
+                        diffuse 0.800000 0.800000 0.800000
+                        specular 1.000000 1.000000 1.000000 0
+                        emissive 0.000000 0.000000 0.000000
+                        texture_unit
+                        {
+                                texture spike_extra_new.dds
+                        }
+                }
+        }
+}
+material destro_f_spiked/Jaw
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.588000 0.588000 0.588000
+                        diffuse 0.588000 0.588000 0.588000
+                        specular 0.000000 0.000000 0.000000 0
+                        emissive 0.400000 0.400000 0.400000
+                        texture_unit
+                        {
+                                texture NULL_01.DDS
+                        }
+                }
+        }
+}
+material destro_f_spiked/Chest
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.588000 0.588000 0.588000
+                        diffuse 0.588000 0.588000 0.588000
+                        specular 0.000000 0.000000 0.000000 0
+                        emissive 0.400000 0.400000 0.400000
+                        texture_unit
+                        {
+                                texture spike_chest_new.png
+                        }
+                }
+        }
+}
+material destro_f_spiked/ExHand
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.588000 0.588000 0.588000
+                        diffuse 0.588000 0.588000 0.588000
+                        specular 0.000000 0.000000 0.000000 0
+                        emissive 0.400000 0.400000 0.400000
+                        texture_unit
+                        {
+                                texture spike_extra_new.dds
+                        }
+                }
+        }
+}
+material destro_f_spiked/Calf
+{
+        technique
+        {
+                pass
+                {
+                        ambient 1.000000 1.000000 1.000000
+                        diffuse 0.800000 0.800000 0.800000
+                        specular 1.000000 1.000000 1.000000 0
+                        emissive 0.000000 0.000000 0.000000
+                        texture_unit
+                        {
+                                texture spiked_boots_new.png
+                        }
+                }
+        }
+}
+material destro_f_spiked/Belt
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.588000 0.588000 0.588000
+                        diffuse 0.588000 0.588000 0.588000
+                        specular 0.000000 0.000000 0.000000 0
+                        emissive 0.400000 0.400000 0.400000
+                        texture_unit
+                        {
+                                texture spike_extra_new.dds
+                        }
+                }
+        }
+}
+material destro_f_spiked/Foot
+{
+        technique
+        {
+                pass
+                {
+                        ambient 1.000000 1.000000 1.000000
+                        diffuse 0.800000 0.800000 0.800000
+                        specular 1.000000 1.000000 1.000000 0
+                        emissive 0.000000 0.000000 0.000000
+                        texture_unit
+                        {
+                                texture spiked_boots_new.png
+                        }
+                }
+        }
+}

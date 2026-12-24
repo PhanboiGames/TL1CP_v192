@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Imageset Name= "TL1CP_PORTRAITS" Imagefile="media/ui/icons/characters/TL1CP_B_PORTRAITS_1.DDS" NativeHorzRes="1024" NativeVertRes="768" AutoScaled="true" >
+	<Image Name="alchmaleiconselected" XPos="0" YPos="0" Width="128" Height="128" />
+	<Image Name="alchmaleiconhover" XPos="0" YPos="128" Width="128" Height="128" />
+	<Image Name="alchmaleicon" XPos="0" YPos="256" Width="128" Height="128" />
+	<Image Name="alchfemiconselected" XPos="128" YPos="0" Width="128" Height="128" />
+	<Image Name="alchfemiconhover" XPos="128" YPos="128" Width="128" Height="128" />
+	<Image Name="alchfemicon" XPos="128" YPos="256" Width="128" Height="128" />
+	<Image Name="destromaleiconselected" XPos="256" YPos="0" Width="128" Height="128" />
+	<Image Name="destromaleiconhover" XPos="256" YPos="128" Width="128" Height="128" />
+	<Image Name="destromaleicon" XPos="256" YPos="256" Width="128" Height="128" />
+	<Image Name="destrofemiconselected" XPos="384" YPos="0" Width="128" Height="128" />
+	<Image Name="destrofemiconhover" XPos="384" YPos="128" Width="128" Height="128" />
+	<Image Name="destrofemicon" XPos="384" YPos="256" Width="128" Height="128" />
+</Imageset>

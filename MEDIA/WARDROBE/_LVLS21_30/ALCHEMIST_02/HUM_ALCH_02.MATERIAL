@@ -1,0 +1,238 @@
+material HuM_Alchemist_02/EXHand
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.588000 0.588000 0.588000
+                        diffuse 0.588000 0.588000 0.588000
+                        specular 0.000000 0.000000 0.000000 0
+                        emissive 0.400000 0.400000 0.400000
+                        texture_unit
+                        {
+                                texture Hu_Alch_02_EXTRA.dds
+                        }
+                }
+        }
+}
+material HUM_Alchemist_02/Helmet
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.745098 0.745098 0.745098
+                        diffuse 0.745098 0.631373 0.529412
+                        specular 0.000000 0.000000 0.000000 0
+                        emissive 0.000000 0.000000 0.000000
+                        texture_unit
+                        {
+                                texture Hu_Alch_02_EXTRA.dds
+                        }
+                }
+        }
+}
+material hum_alchemist_02/MidArm
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.588000 0.588000 0.588000
+                        diffuse 0.588000 0.588000 0.588000
+                        specular 0.000000 0.000000 0.000000 0
+                        emissive 0.400000 0.400000 0.400000
+                        texture_unit
+                        {
+                                texture null_01.dds
+                        }
+                }
+        }
+}
+material HUM_alchemist_02/exChest
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.745098 0.745098 0.745098
+                        diffuse 0.745098 0.631373 0.529412
+                        specular 0.000000 0.000000 0.000000 0
+                        emissive 0.000000 0.000000 0.000000
+                        texture_unit
+                        {
+                                texture Hu_Alch_02_EXTRA.dds
+                        }
+                }
+        }
+}
+material HuM_alchemist_02/Hand
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.588000 0.588000 0.588000
+                        diffuse 0.588000 0.588000 0.588000
+                        specular 0.000000 0.000000 0.000000 0
+                        emissive 0.400000 0.400000 0.400000
+                        texture_unit
+                        {
+                                texture null_01.dds
+                        }
+                }
+        }
+}
+material Hum_alchemist_02/Thighs
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.588000 0.588000 0.588000
+                        diffuse 0.588000 0.588000 0.588000
+                        specular 0.000000 0.000000 0.000000 0
+                        emissive 0.400000 0.400000 0.400000
+                        texture_unit
+                        {
+                                texture null_01.dds
+                        }
+                }
+        }
+}
+material HuM_alchemist_02/Calf
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.588000 0.588000 0.588000
+                        diffuse 0.588000 0.588000 0.588000
+                        specular 0.000000 0.000000 0.000000 0
+                        emissive 0.000000 0.000000 0.000000
+                        texture_unit
+                        {
+                                texture null_01.dds
+                        }
+                }
+        }
+}
+material HuM_alchemist_02/Foot
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.588000 0.588000 0.588000
+                        diffuse 0.588000 0.588000 0.588000
+                        specular 0.000000 0.000000 0.000000 0
+                        emissive 0.000000 0.000000 0.000000
+                        texture_unit
+                        {
+                                texture null_01.dds
+                        }
+                }
+        }
+}
+material HuM_Alchemist_02/Belt
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.588000 0.588000 0.588000
+                        diffuse 0.588000 0.588000 0.588000
+                        specular 0.000000 0.000000 0.000000 0
+                        emissive 0.400000 0.400000 0.400000
+                        texture_unit
+                        {
+                                texture Hu_Alch_02_EXTRA.dds
+                        }
+                }
+        }
+}
+material Hum_Alchemist_02/EXTRA
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.745098 0.745098 0.745098
+                        diffuse 0.745098 0.631373 0.529412
+                        specular 0.000000 0.000000 0.000000 0
+                        emissive 0.000000 0.000000 0.000000
+                        texture_unit
+                        {
+                                texture Hu_Alch_02_EXTRA.dds
+                        }
+                }
+        }
+}
+material HuM_alchemist_02/Chest
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.588000 0.588000 0.588000
+                        diffuse 0.588000 0.588000 0.588000
+                        specular 0.000000 0.000000 0.000000 0
+                        emissive 0.400000 0.400000 0.400000
+                        texture_unit
+                        {
+                                texture null_01.dds
+                        }
+                }
+        }
+}
+material hum_alchemist_02/Excalf
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.588000 0.588000 0.588000
+                        diffuse 0.588000 0.588000 0.588000
+                        specular 0.000000 0.000000 0.000000 0
+                        emissive 0.400000 0.400000 0.400000
+                        texture_unit
+                        {
+                                texture Hu_Alch_02_EXTRA.dds
+                        }
+                }
+        }
+}
+material HuM_alchemist_02/Forearm
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.588000 0.588000 0.588000
+                        diffuse 0.588000 0.588000 0.588000
+                        specular 0.000000 0.000000 0.000000 0
+                        emissive 0.400000 0.400000 0.400000
+                        texture_unit
+                        {
+                                texture null_01.dds
+                        }
+                }
+        }
+}
+material Hum_Alchemist_02/Pauldrons
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.588000 0.588000 0.588000
+                        diffuse 0.588000 0.588000 0.588000
+                        specular 0.000000 0.000000 0.000000 0
+                        emissive 0.000000 0.000000 0.000000
+                        texture_unit
+                        {
+                                texture Hu_Alch_02_EXTRA.dds
+                        }
+                }
+        }
+}

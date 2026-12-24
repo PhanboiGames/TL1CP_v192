@@ -1,0 +1,102 @@
+material tl2_alch_hair_m/Hair
+{
+	technique
+	{
+		pass
+		{
+			ambient 0.745098 0.745098 0.745098
+			diffuse 0.745098 0.631373 0.529412
+			specular 0.000000 0.000000 0.000000 0
+			emissive 0.000000 0.000000 0.000000
+			texture_unit
+			{
+				texture null_01.dds
+			}
+		}
+	}
+}
+material Hum_M/Scalp
+{
+	technique
+	{
+		pass
+		{
+			ambient 0.588000 0.588000 0.588000
+			diffuse 0.588000 0.588000 0.588000
+			specular 0.000000 0.000000 0.000000 0
+			emissive 0.400000 0.400000 0.400000
+			texture_unit
+			{
+				texture null_01.dds
+			}
+		}
+	}
+}
+material Hum_M/Eyes
+{
+	technique
+	{
+		pass
+		{
+			ambient 0.588000 0.588000 0.588000
+			diffuse 0.588000 0.588000 0.588000
+			specular 0.000000 0.000000 0.000000 0
+			emissive 0.400000 0.400000 0.400000
+			texture_unit
+			{
+				texture null_01.dds
+			}
+		}
+	}
+}
+material Hum_M/Ears
+{
+	technique
+	{
+		pass
+		{
+			ambient 0.588000 0.588000 0.588000
+			diffuse 0.588000 0.588000 0.588000
+			specular 0.000000 0.000000 0.000000 0
+			emissive 0.400000 0.400000 0.400000
+			texture_unit
+			{
+				texture null_01.dds
+			}
+		}
+	}
+}
+material Hum_M/JawSide
+{
+	technique
+	{
+		pass
+		{
+			ambient 0.588000 0.588000 0.588000
+			diffuse 0.588000 0.588000 0.588000
+			specular 0.000000 0.000000 0.000000 0
+			emissive 0.400000 0.400000 0.400000
+			texture_unit
+			{
+				texture null_01.dds
+			}
+		}
+	}
+}
+material Hum_M/Jaw
+{
+	technique
+	{
+		pass
+		{
+			ambient 0.588000 0.588000 0.588000
+			diffuse 0.588000 0.588000 0.588000
+			specular 0.000000 0.000000 0.000000 0
+			emissive 0.400000 0.400000 0.400000
+			texture_unit
+			{
+				texture null_01.dds
+			}
+		}
+	}
+}

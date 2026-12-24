@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Imageset Name= "TL1CP_PORTRAITS_2" Imagefile="media/ui/icons/characters/TL1CP_B_PORTRAITS_2.DDS" NativeHorzRes="1024" NativeVertRes="768" AutoScaled="true" >
+	<Image Name="vanqmaleiconselected" XPos="0" YPos="0" Width="128" Height="128" />
+	<Image Name="vanqmaleiconhover" XPos="0" YPos="128" Width="128" Height="128" />
+	<Image Name="vanqmaleicon" XPos="0" YPos="256" Width="128" Height="128" />
+	<Image Name="vanqfemiconselected" XPos="128" YPos="0" Width="128" Height="128" />
+	<Image Name="vanqfemiconhover" XPos="128" YPos="128" Width="128" Height="128" />
+	<Image Name="vanqfemicon" XPos="128" YPos="256" Width="128" Height="128" />
+</Imageset>

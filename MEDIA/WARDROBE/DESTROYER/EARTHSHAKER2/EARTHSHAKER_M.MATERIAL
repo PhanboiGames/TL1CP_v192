@@ -1,0 +1,204 @@
+material Earthshaker_m/Thighs
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.588000 0.588000 0.588000
+                        diffuse 0.588000 0.588000 0.588000
+                        specular 0.000000 0.000000 0.000000 0
+                        emissive 0.400000 0.400000 0.400000
+                        texture_unit
+                        {
+                                texture PHALANX_PANTS.PNG
+                        }
+                }
+        }
+}
+material Earthshaker_m/Helmet
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.600000 0.600000 0.600000
+                        diffuse 0.600000 0.600000 0.600000
+                        specular 0.900000 0.900000 0.900000 0
+                        emissive 0.000000 0.000000 0.000000
+                        texture_unit
+                        {
+                                texture phalanx_extra.dds
+                        }
+                }
+        }
+}
+material Earthshaker_m/ExFoot
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.600000 0.600000 0.600000
+                        diffuse 0.600000 0.600000 0.600000
+                        specular 0.900000 0.900000 0.900000 0
+                        emissive 0.000000 0.000000 0.000000
+                        texture_unit
+                        {
+                                texture phalanx_extra.dds
+                        }
+                }
+        }
+}
+material Earthshaker_m/MidArm
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.588000 0.588000 0.588000
+                        diffuse 0.588000 0.588000 0.588000
+                        specular 0.000000 0.000000 0.000000 0
+                        emissive 0.000000 0.000000 0.000000
+                        texture_unit
+                        {
+                                texture PHALANX_CHEST.PNG
+                        }
+                }
+        }
+}
+material Earthshaker_m/Pauldrons
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.600000 0.600000 0.600000
+                        diffuse 0.600000 0.600000 0.600000
+                        specular 0.900000 0.900000 0.900000 0
+                        emissive 0.000000 0.000000 0.000000
+                        texture_unit
+                        {
+                                texture phalanx_extra.dds
+                        }
+                }
+        }
+}
+material Earthshaker_m/Hand
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.588000 0.588000 0.588000
+                        diffuse 0.588000 0.588000 0.588000
+                        specular 0.000000 0.000000 0.000000 0
+                        emissive 0.400000 0.400000 0.400000
+                        texture_unit
+                        {
+                                texture PHALANX_GLOVES.PNG
+                        }
+                }
+        }
+}
+material Earthshaker_m/Belt
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.600000 0.600000 0.600000
+                        diffuse 0.600000 0.600000 0.600000
+                        specular 0.900000 0.900000 0.900000 0
+                        emissive 0.000000 0.000000 0.000000
+                        texture_unit
+                        {
+                                texture phalanx_extra.dds
+                        }
+                }
+        }
+}
+material Earthshaker_m/Eyes
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.588000 0.588000 0.588000
+                        diffuse 0.588000 0.588000 0.588000
+                        specular 0.000000 0.000000 0.000000 0
+                        emissive 0.400000 0.400000 0.400000
+                        texture_unit
+                        {
+                                texture NULL_01.DDS
+                        }
+                }
+        }
+}
+material Earthshaker_m/ExChest
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.600000 0.600000 0.600000
+                        diffuse 0.600000 0.600000 0.600000
+                        specular 0.900000 0.900000 0.900000 0
+                        emissive 0.000000 0.000000 0.000000
+                        texture_unit
+                        {
+                                texture phalanx_extra.dds
+                        }
+                }
+        }
+}
+material Earthshaker_m/Jaw
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.588000 0.588000 0.588000
+                        diffuse 0.588000 0.588000 0.588000
+                        specular 0.000000 0.000000 0.000000 0
+                        emissive 0.400000 0.400000 0.400000
+                        texture_unit
+                        {
+                                texture NULL_01.DDS
+                        }
+                }
+        }
+}
+material Earthshaker_m/Chest
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.588000 0.588000 0.588000
+                        diffuse 0.588000 0.588000 0.588000
+                        specular 0.000000 0.000000 0.000000 0
+                        emissive 0.000000 0.000000 0.000000
+                        texture_unit
+                        {
+                                texture PHALANX_CHEST.PNG
+                        }
+                }
+        }
+}
+material Earthshaker_m/ExForearm
+{
+        technique
+        {
+                pass
+                {
+                        ambient 0.600000 0.600000 0.600000
+                        diffuse 0.600000 0.600000 0.600000
+                        specular 0.900000 0.900000 0.900000 0
+                        emissive 0.000000 0.000000 0.000000
+                        texture_unit
+                        {
+                                texture phalanx_extra.dds
+                        }
+                }
+        }
+}

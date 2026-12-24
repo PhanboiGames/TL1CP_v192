@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Imageset Name= "tl1_armor_icons_4-6" Imagefile="media/ui/icons/armor_tl1cp/tl1_armor_icons_4-6.dds" NativeHorzRes="1024" NativeVertRes="768" AutoScaled="true" >
+	<!-- row 1 -->
+	<Image Name="icons_tl1armor_alch04_chest" XPos="1" YPos="1" Width="62" Height="62" />
+	<Image Name="icons_tl1armor_1x2" XPos="65" YPos="1" Width="62" Height="62" />
+	<Image Name="icons_tl1armor_1x3" XPos="129" YPos="1" Width="62" Height="62" />
+	<Image Name="icons_tl1armor_1x4" XPos="193" YPos="1" Width="62" Height="62" />
+	<Image Name="icons_tl1armor_1x5" XPos="257" YPos="1" Width="62" Height="62" />
+	<Image Name="icons_tl1armor_1x6" XPos="321" YPos="1" Width="62" Height="62" />
+	<Image Name="icons_tl1armor_destro04_chest" XPos="385" YPos="1" Width="62" Height="62" />
+	<Image Name="icons_tl1armor_1x8" XPos="449" YPos="1" Width="62" Height="62" />
+	<!-- row 2 -->
+	<Image Name="icons_tl1armor_alch04_gloves" XPos="1" YPos="65" Width="62" Height="62" />
+	<Image Name="icons_tl1armor_2x2" XPos="65" YPos="65" Width="62" Height="62" />
+	<Image Name="icons_tl1armor_2x3" XPos="129" YPos="65" Width="62" Height="62" />
+	<Image Name="icons_tl1armor_2x4" XPos="193" YPos="65" Width="62" Height="62" />
+	<Image Name="icons_tl1armor_2x5" XPos="257" YPos="65" Width="62" Height="62" />
+	<Image Name="icons_tl1armor_2x6" XPos="321" YPos="65" Width="62" Height="62" />
+	<Image Name="icons_tl1armor_destro04_gloves" XPos="385" YPos="65" Width="62" Height="62" />
+	<Image Name="icons_tl1armor_2x8" XPos="449" YPos="65" Width="62" Height="62" />
+	<!-- row 3 -->
+	<Image Name="icons_tl1armor_alch04_helmet" XPos="1" YPos="129" Width="62" Height="62" />
+	<Image Name="icons_tl1armor_3x2" XPos="65" YPos="129" Width="62" Height="62" />
+	<Image Name="icons_tl1armor_3x3" XPos="129" YPos="129" Width="62" Height="62" />
+	<Image Name="icons_tl1armor_3x4" XPos="193" YPos="129" Width="62" Height="62" />
+	<Image Name="icons_tl1armor_3x5" XPos="257" YPos="129" Width="62" Height="62" />
+	<Image Name="icons_tl1armor_3x6" XPos="321" YPos="129" Width="62" Height="62" />
+	<Image Name="icons_tl1armor_destro04_helmet" XPos="385" YPos="129" Width="62" Height="62" />
+	<Image Name="icons_tl1armor_3x8" XPos="449" YPos="129" Width="62" Height="62" />
+	<!-- row 4 -->
+	<Image Name="icons_tl1armor_alch04_pants" XPos="1" YPos="193" Width="62" Height="62" />
+	<Image Name="icons_tl1armor_4x2" XPos="65" YPos="193" Width="62" Height="62" />
+	<Image Name="icons_tl1armor_4x3" XPos="129" YPos="193" Width="62" Height="62" />
+	<Image Name="icons_tl1armor_4x4" XPos="193" YPos="193" Width="62" Height="62" />
+	<Image Name="icons_tl1armor_4x5" XPos="257" YPos="193" Width="62" Height="62" />
+	<Image Name="icons_tl1armor_4x6" XPos="321" YPos="193" Width="62" Height="62" />
+	<Image Name="icons_tl1armor_destro04_pants" XPos="385" YPos="193" Width="62" Height="62" />
+	<Image Name="icons_tl1armor_4x8" XPos="449" YPos="193" Width="62" Height="62" />
+	<!-- row 5 -->
+	<Image Name="icons_tl1armor_alch04_shoulders" XPos="1" YPos="257" Width="62" Height="62" />
+	<Image Name="icons_tl1armor_5x2" XPos="65" YPos="257" Width="62" Height="62" />
+	<Image Name="icons_tl1armor_5x3" XPos="129" YPos="257" Width="62" Height="62" />
+	<Image Name="icons_tl1armor_5x4" XPos="193" YPos="257" Width="62" Height="62" />
+	<Image Name="icons_tl1armor_5x5" XPos="257" YPos="257" Width="62" Height="62" />
+	<Image Name="icons_tl1armor_5x6" XPos="321" YPos="257" Width="62" Height="62" />
+	<Image Name="icons_tl1armor_destro04_shoulders" XPos="385" YPos="257" Width="62" Height="62" />
+	<Image Name="icons_tl1armor_5x8" XPos="449" YPos="257" Width="62" Height="62" />
+	<!-- row 6 -->
+	<Image Name="icons_tl1armor_alch04_boots" XPos="1" YPos="321" Width="62" Height="62" />
+	<Image Name="icons_tl1armor_6x2" XPos="65" YPos="321" Width="62" Height="62" />
+	<Image Name="icons_tl1armor_6x3" XPos="129" YPos="321" Width="62" Height="62" />
+	<Image Name="icons_tl1armor_6x4" XPos="193" YPos="321" Width="62" Height="62" />
+	<Image Name="icons_tl1armor_6x5" XPos="257" YPos="321" Width="62" Height="62" />
+	<Image Name="icons_tl1armor_6x6" XPos="321" YPos="321" Width="62" Height="62" />
+	<Image Name="icons_tl1armor_destro04_boots" XPos="385" YPos="321" Width="62" Height="62" />
+	<Image Name="icons_tl1armor_6x8" XPos="449" YPos="321" Width="62" Height="62" />
+	<!-- row 7 -->
+	<Image Name="icons_tl1armor_7x1" XPos="1" YPos="385" Width="62" Height="62" />
+	<Image Name="icons_tl1armor_7x2" XPos="65" YPos="385" Width="62" Height="62" />
+	<Image Name="icons_tl1armor_7x3" XPos="129" YPos="385" Width="62" Height="62" />
+	<Image Name="icons_tl1armor_7x4" XPos="193" YPos="385" Width="62" Height="62" />
+	<Image Name="icons_tl1armor_7x5" XPos="257" YPos="385" Width="62" Height="62" />
+	<Image Name="icons_tl1armor_7x6" XPos="321" YPos="385" Width="62" Height="62" />
+	<Image Name="icons_tl1armor_7x7" XPos="385" YPos="385" Width="62" Height="62" />
+	<Image Name="icons_tl1armor_7x8" XPos="449" YPos="385" Width="62" Height="62" />
+	<!-- row 8 -->
+	<Image Name="icons_tl1armor_8x1" XPos="1" YPos="449" Width="62" Height="62" />
+	<Image Name="icons_tl1armor_8x2" XPos="65" YPos="449" Width="62" Height="62" />
+	<Image Name="icons_tl1armor_8x3" XPos="129" YPos="449" Width="62" Height="62" />
+	<Image Name="icons_tl1armor_8x4" XPos="193" YPos="449" Width="62" Height="62" />
+	<Image Name="icons_tl1armor_8x5" XPos="257" YPos="449" Width="62" Height="62" />
+	<Image Name="icons_tl1armor_8x6" XPos="321" YPos="449" Width="62" Height="62" />
+	<Image Name="icons_tl1armor_8x7" XPos="385" YPos="449" Width="62" Height="62" />
+	<Image Name="icons_tl1armor_8x8" XPos="449" YPos="449" Width="62" Height="62" />
+</Imageset>
